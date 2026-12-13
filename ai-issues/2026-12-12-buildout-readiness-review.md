@@ -22,3 +22,11 @@
 
 ## Limitations and authority
 This is remote repository, connector and planning-document review, not local code execution or a fresh browser audit. Dec 12 reports are owner-supplied, not independently reproduced. No live ad checks, runtime changes, main merge, deployment, schedule activation or approval. Documentation saved separately to preserve audit history. Reconsider when local candidates and exact tests are available.
+
+## Additional owner-approved UI requirement — fullscreen theme toggle (2026-12-12)
+
+- ID: ILT-UI-FS-THEME. Status: OPEN — planned for the current UI correction/consolidation candidate, before weekly publication scheduling; not a new page or standalone 2027 release.
+- Add the existing light/dark toggle to every fullscreen-capable page, including custom fullscreen shells. Use one compact sun/moon control in the fullscreen toolbar, preferably immediately before Exit, with responsive placement where necessary. No new toolbar, footer, floating control, or duplicate action.
+- Reuse the existing global theme state, persistence, semantic colors and accessible control behavior. Switching must preserve fullscreen, active timer/clock state, audio, keyboard behavior and display stability; retain the chosen theme when returning to normal mode.
+- Acceptance: reconcile current fullscreen route inventory (last reported 97); verify one accessible toggle, light/dark switching, persistence, desktop/mobile/landscape fit, and no timer interruption or visual regression. Include in existing route-level UI acceptance evidence. Preserve protected pages and ad behavior.
+- Owner requested planning only at this point. No implementation prompt, runtime change, schedule change or production authorization.

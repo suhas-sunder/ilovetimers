@@ -26,7 +26,7 @@ Date: 2026-12-15. Stage 1 (governance and positioning), PARTIAL; no implementati
 | GAM-03 | Party / random timer | Hidden/random expiry, pass-the-device, unbiased bounded duration, optional sound | Compare existing chaos and video-game challenge timers; extend rather than duplicate if overlap |
 | GAM-04 | Visual hourglass, debate, poker blind progression | Existing visual/meeting/interval/round routes may already cover; poker is neutral casual timing only, not gambling services | Presets or defer; no keyword clones |
 | COOK-01 | Existing kitchen/multiple/egg/tea/pizza | Verify use cases, preset accuracy and links; independent simultaneous named timers | Preserve; investigate discovery and UX, don't reindex by default |
-| COOK-02 | Multi-stage meal timing | Parallel independent dishes + named sequential steps, next cue, pause/resume, manual completion, audible/visual cues | Pilot candidate distinct from generic multiple timers and interval timer |
+| COOK-02 | Meal finish-together planner | Backward from serving time using own dish durations, staggered starts, optional named steps, delay adjustment, manual completion and cues | Pilot candidate distinct from generic multiple timers and interval timer |
 | COOK-03 | Pasta, coffee, BBQ, bread proofing | Source-backed timing ranges; coffee pour stages or fermentation/checkpoints may be distinct; no doneness/food safety guarantees | Test as presets before dedicated routes; lower priority unless evidence |
 | CUS-01 | Existing interval, countdown, multiple timers | Reusable custom sequences, repeats, named local presets, configurable alerts, versioned share links | Audit existing features; no accounts/server |
 | CUS-02 | Embeddable widget | Optional lightweight ad-free cross-origin display, privacy-safe and user-controlled; no forced backlinks | Defer until retention/sharing evidence and iframe/CSP/security feasibility |
@@ -42,7 +42,7 @@ Existing authorized work and production hold take precedence. Dates are planning
 | Feb | R1 EVT-02/CUS-01 | Extend one existing custom date or sequence workflow, versioned share/local presets as justified; validate DST/timezone, browser lifecycle, storage and privacy. |
 | Mar | R2 EVT-03 | Pilot one recurring everyday countdown with explicit recurrence rules; no generic clone. |
 | Apr | R3 GAM-02 | Multiplayer turn timer only if market and portfolio separation validated; test full state machine and accessibility. |
-| May | R4 COOK-02 | Multi-stage cooking pilot; verify parallel vs sequential flows, cues and user task fit. |
+| May | R4 COOK-02 | Meal finish-together pilot; verify backward scheduling, parallel vs sequential flows, cues and user task fit. |
 | Jun–Aug | R5 EVT-04 | Selected seasonal events, publish in advance of relevant demand; only distinct, supported pages; retain stable evergreen URLs. |
 | Sep–Oct | R6 GAM-03/COOK-03/CUS-01 | One best evidenced follow-on workflow, not all ideas; evaluate previous cohorts and choose. |
 | Nov–Dec | R7 EVT-05/CUS-02 | Retention/share/embedding only if validated; refine existing seasonal tools ahead of year-end. |
@@ -61,8 +61,8 @@ Existing authorized work and production hold take precedence. Dates are planning
 
 | Stage | Status | Next deliverable |
 |---|---|---|
-| S1 governance | PARTIAL | Verify current production SHA/deploy, audit status, existing schedule, tracker completeness; resolve old hold without overriding it |
-| S2 research | NOT STARTED | Dated competitor/demand/intent research, priorities and gaps |
+| S1 governance | PARTIAL | Main/deploy match and CI success confirmed; reconcile exact prior acceptance, live smoke and tracker rendering |
+| S2 research | PARTIAL | Public benchmark and first-party regional evidence recorded; hands-on trials and market-demand coverage outstanding |
 | S3 specification | NOT STARTED | Reconciled feature register and acceptance |
 | S4 visual | NOT STARTED | Real both-theme prototypes and owner review |
 | S5 technical | NOT STARTED | Actual source feasibility and test plan |
@@ -77,3 +77,8 @@ Queue:
 - EXP-S3–S7: only after relevant upstream research; use latest build guidelines, update this register/evidence index, obtain explicit owner visual approval at S4. Recommended Codex high reasoning for state machine and browser regression, independent review for readiness.
 
 Resume: read this file, evidence index, current tracker and branch. Continue S1 closure or independent Stage 2 research; never claim work is complete from a drafted plan.
+
+
+## Latest research and governance delta (2026-12-15)
+
+See [Stage 1 reconciliation and Stage 2 research](2026-12-15-expansion-market-research.md) for verified current main/deploy identity and CI run, stale audit-register caveat, existing tool overlap, actual competitor comparisons, independent user reports, revised opportunity choices and precise open queue. S1 and S2 remain PARTIAL. The stronger cooking candidate is meal coordination, not a generic multi-stage clone; multiplayer should support optional count-up awareness as well as limits. Generic sequence and single-date tools already exist. Stage 2 market volumes remain unknown (Semrush API units exhausted); no purchases. Continue from the new record's queue; its later evidence supersedes earlier provisional assumptions, not existing owner protections or authority.

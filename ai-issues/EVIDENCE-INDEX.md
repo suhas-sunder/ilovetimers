@@ -12,3 +12,7 @@ Internal planning records; public repository contains sanitized findings only. P
 | EXP-20261215-001 | 2026-12-15 | Planned | [Provisional release and measurement plan](2027-timer-expansion-plan.md); no live experiment or activation |
 
 Resume from expansion register's stable queue IDs; update this index when new research, decisions, validation or experiments occur. Private PROJECT - iLoveTimers.com tracker is authoritative for stage status and schedule; no operational dates locked.
+
+| VAL-20261215-002 | 2026-12-15 | Partial verified | [Deployment and audit reconciliation](2026-12-15-expansion-market-research.md) — main equals production and CI successful; acceptance coverage pending |
+| RES-20261215-002 | 2026-12-15 | Partial | [Market and competitor research](2026-12-15-expansion-market-research.md) — public benchmark, first-party geography, anecdotal feedback, Semrush unavailable, browser trials pending |
+| DEC-20261215-002 | 2026-12-15 | Proposed | [Opportunity decisions](2026-12-15-expansion-market-research.md) — meal coordination rather than generic cooking sequence, count-up game option, reuse existing tools |

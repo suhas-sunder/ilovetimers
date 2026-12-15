@@ -13,6 +13,10 @@ Internal planning records; public repository contains sanitized findings only. P
 | VAL-20261215-002 | 2026-12-15 | Partial verified | [Deployment and audit reconciliation](2026-12-15-expansion-market-research.md) — main equals production and CI successful; acceptance coverage pending |
 | RES-20261215-002 | 2026-12-15 | Partial | [Market and competitor research](2026-12-15-expansion-market-research.md) — public benchmark, first-party geography, anecdotal feedback, Semrush unavailable, browser trials pending |
 | DEC-20261215-002 | 2026-12-15 | Proposed | [Opportunity decisions](2026-12-15-expansion-market-research.md) — meal coordination rather than generic cooking sequence, count-up game option, reuse existing tools |
+| VAL-20261215-003 | 2026-12-15 | Partial verified | [Stage 2B](2026-12-15-expansion-opportunity-matrix.md) — historical CI job coverage and exact owner ad policy |
+| RES-20261215-003 | 2026-12-15 | Partial | [Stage 2B](2026-12-15-expansion-opportunity-matrix.md) — source inventory, adjacent use cases and first-party query signals |
+| DEC-20261215-003 | 2026-12-15 | Resolved for planning | [Stage 2B](2026-12-15-expansion-opportunity-matrix.md) — board-game portfolio ownership |
+| DEC-20261215-004 | 2026-12-15 | Proposed | [Stage 2B](2026-12-15-expansion-opportunity-matrix.md) — pilot selection and measurement rules |
 
 Resume from expansion register's stable queue IDs; update this index when new research, decisions, validation or experiments occur. Private PROJECT - iLoveTimers.com tracker is authoritative for stage status and schedule; no operational dates locked.
 

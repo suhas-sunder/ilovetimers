@@ -13,3 +13,9 @@ Only then assign a release date. Keep just one independently useful scope per si
 [Expansion development plan](https://github.com/suhas-sunder/website-build-guidelines-for-personal-projects/blob/main/projects/ilovetimers/releases.csv). Provisional ideas are not schedule entries; preserve the millisecond timer and fullscreen.
 
 Use the [shared exact release handoff](https://github.com/suhas-sunder/website-build-guidelines-for-personal-projects/blob/main/projects/release-readiness/scheduler-handoff.json) for existing publication ownership and exact due targets. This note does not activate a schedule or authorize a deployment. Carry this note into the next suitable build candidate during development; do not change an already locked release commit just to add it.
+
+## Finish built releases first
+
+No nearly finished unpublished release was found in the verified inventory. New roadmap work stays separate and must not displace older built work if an existing candidate is found.
+
+[Portfolio development priorities](https://github.com/suhas-sunder/website-build-guidelines-for-personal-projects/blob/main/projects/release-readiness/development-first.md).
